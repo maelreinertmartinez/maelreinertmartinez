@@ -1,10 +1,6 @@
 ![alt text](./header.png)
 
-# Maël Reinert Martinez - Portfolio
-
-## 👋 Présentation
-
-Bonjour, je suis Maël Reinert Martinez, un développeur web passionné par la création d'applications innovantes et performantes. Mon expertise couvre principalement le développement front-end avec VueJS, ainsi que le back-end avec Laravel.
+Je suis Maël Reinert Martinez, un développeur web passionné par la création d'applications innovantes et performantes. Mon expertise couvre principalement le développement front-end avec VueJS, ainsi que le back-end avec Laravel.
 
 ## 🚀 Projets phares
 
